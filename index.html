@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planaroo - מתכנן טיול יום</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🌍 Planaroo</h1>
+        <p>מתכנן טיול יום בישראל</p>
+    </header>
+
+    <main>
+        <div class="form-group">
+            <label for="category">מה בא לך לעשות?</label>
+            <select id="category">
+                <option value="">-- בחר קטגוריה --</option>
+                <option value="hiking">הליכה אתגרית</option>
+                <option value="museums">מוזיאונים</option>
+                <option value="restaurants">מסעדות יוצאות דופן</option>
+                <option value="city">סיבוב בעיר</option>
+                <option value="water">פעילויות מים</option>
+                <option value="history">עתיקות</option>
+                <option value="nature">חיק הטבע</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="region">באיזה אזור?</label>
+            <select id="region" disabled>
+                <option value="">-- קודם בחר קטגוריה --</option>
+                <option value="north">צפון</option>
+                <option value="center">מרכז</option>
+                <option value="south">דרום</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="place">לאן נוסעים?</label>
+            <select id="place" disabled>
+                <option value="">-- קודם בחר אזור --</option>
+            </select>
+        </div>
+
+        <div id="result-card" class="hidden">
+            <h2 id="res-title"></h2>
+            <div class="weather-box" id="res-weather">טוען מזג אוויר...</div>
+            
+            <div class="info-row">
+                <strong>📍 הפעילות:</strong>
+                <span id="res-desc"></span>
+            </div>
+            
+            <div class="info-row">
+                <strong>🍽️ איפה אוכלים?</strong>
+                <span id="res-eat"></span>
+            </div>
+            
+            <div class="info-row">
+                <strong>💡 Fun Fact:</strong>
+                <span id="res-fact"></span>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="./script.js" defer></script>
+</body>
+</html>
